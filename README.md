@@ -37,6 +37,7 @@
 ## Полезные ссылки и документы
 
 - Почему пишем на Java и используем Leaflet: [Обоснование выбора стека](./docs/justification.md)
+- Задачи и дорожная карта проекта: [docs/tasks.md](./docs/tasks.md)
 - Макеты экранов: [design/layout/](./design/layout/)
 - Дизайн экранов: [design/design/](./design/design/)  в разработке
 - Карты разных лет и источники: [maps/](./maps/)
